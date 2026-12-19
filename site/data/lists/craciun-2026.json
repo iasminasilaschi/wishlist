@@ -7,7 +7,6 @@
       "category": "Pentru ceai",
       "note": "Unul, oricare, dar parcă ăla transparent cu albinuță mi se pare cel mai cute:",
       "image": "images/miere.jpg",
-      "top": true,
       "options": [
         {
           "name": "Ceramic, ca la Cimbru"
@@ -292,7 +291,8 @@
       "price": "34,92 lei",
       "note": "Asta o vreau! Varianta roz. Pe Temu e în depozit local, deci ajunge în 3 zile.",
       "image": "images/geanta-machiaj.jpg",
-      "link": "https://share.temu.com/VtB4LZKy8XB"
+      "link": "https://share.temu.com/VtB4LZKy8XB",
+      "top": true
     },
     {
       "id": "carte",
