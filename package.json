@@ -1,0 +1,10 @@
+{
+  "name": "wishlist",
+  "private": true,
+  "type": "module",
+  "description": "Iasmi's wishlist: a static site published with GitHub Pages.",
+  "scripts": {
+    "check": "node scripts/check.mjs",
+    "start": "python3 -m http.server 8000 --directory site"
+  }
+}

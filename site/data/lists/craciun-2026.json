@@ -1,0 +1,371 @@
+{
+  "updated": "2026-12-19",
+  "items": [
+    {
+      "id": "miere",
+      "name": "Borcan de miere cu bețișor",
+      "category": "Pentru ceai",
+      "note": "Unul, oricare, dar parcă ăla transparent cu albinuță mi se pare cel mai cute:",
+      "image": "images/miere.jpg",
+      "top": true,
+      "options": [
+        {
+          "name": "Ceramic, ca la Cimbru"
+        },
+        {
+          "name": "Cu albină, Zara Home",
+          "price": "89,90 lei",
+          "link": "https://www.zarahome.com/ro/recipient-miere-din-borosilicat-cu-albina-l42919413"
+        },
+        {
+          "name": "Orice altul cute"
+        }
+      ]
+    },
+    {
+      "id": "vopsele",
+      "name": "Vopsele Angelus, 29,5 ml",
+      "category": "Pictat papuci",
+      "price": "~29 lei bucata",
+      "note": "Sau neon, sidefat, glitter.",
+      "art": "paint",
+      "link": "https://paintup.ro",
+      "top": true,
+      "colors": [
+        {
+          "name": "Albastru deschis",
+          "color": "#8fc7ee"
+        },
+        {
+          "name": "Mov",
+          "color": "#8a63c9"
+        },
+        {
+          "name": "Crem",
+          "color": "#f6e3b8"
+        },
+        {
+          "name": "Culoarea pielii",
+          "color": "#e8b08d"
+        },
+        {
+          "name": "Petal Pink",
+          "color": "#f7b9cb",
+          "have": true
+        },
+        {
+          "name": "Black",
+          "color": "#111111",
+          "have": true
+        },
+        {
+          "name": "White",
+          "color": "#ffffff",
+          "have": true
+        },
+        {
+          "name": "Flat White",
+          "color": "#f7f7f4",
+          "have": true
+        },
+        {
+          "name": "Brown",
+          "color": "#4a2c20",
+          "have": true
+        },
+        {
+          "name": "Red",
+          "color": "#d3260f",
+          "have": true
+        },
+        {
+          "name": "Yellow",
+          "color": "#f9d800",
+          "have": true
+        },
+        {
+          "name": "Blue",
+          "color": "#1237a8",
+          "have": true
+        },
+        {
+          "name": "Olive",
+          "color": "#3f4436",
+          "have": true
+        },
+        {
+          "name": "Avocado",
+          "color": "#6f8a4e",
+          "have": true
+        },
+        {
+          "name": "Metallic Gold",
+          "color": "#d9a441",
+          "have": true
+        },
+        {
+          "name": "18K Gold",
+          "color": "#b59a45",
+          "have": true
+        },
+        {
+          "name": "Sterling Silver",
+          "color": "#b9b9bb",
+          "have": true
+        },
+        {
+          "name": "SneakArts UV Noir",
+          "color": "#e9e6ee",
+          "have": true
+        },
+        {
+          "name": "4-Coat Flat",
+          "color": "#eeeeee",
+          "have": true
+        },
+        {
+          "name": "4-Coat Satin",
+          "color": "#eeeeee",
+          "have": true
+        },
+        {
+          "name": "2-Soft",
+          "color": "#eeeeee",
+          "have": true
+        },
+        {
+          "name": "2-Hard",
+          "color": "#eeeeee",
+          "have": true
+        }
+      ]
+    },
+    {
+      "id": "pensule",
+      "name": "Pensule de detalii, cât mai minuscule",
+      "category": "Pictat papuci",
+      "note": "Angelus sau de nail art.",
+      "art": "brushes",
+      "link": "https://paintup.ro/product/pensule-angelus-pentru-detalii/"
+    },
+    {
+      "id": "markere",
+      "name": "Markere goale pentru vopsea",
+      "category": "Pictat papuci",
+      "price": "de la ~30 lei",
+      "note": "Cele mai subțiri pe care le găsești.",
+      "art": "marker",
+      "options": [
+        {
+          "name": "Marker gol Angelus, vârf de 3 mm",
+          "price": "~30 lei",
+          "link": "https://paintup.ro/product/marker-gol-pentru-vopsit-angelus/"
+        },
+        {
+          "name": "Set de markere goale, 5 mm",
+          "price": "55 lei",
+          "link": "https://paintup.ro/product/set-de-markere-goale-pentru-vopsea-angelus-5-0-mm/"
+        }
+      ],
+      "todo": "magazinul zice să nu pui vopsea Metallic sau Neon în ele."
+    },
+    {
+      "id": "thin",
+      "name": "Angelus 2-Thin, 29,5 ml",
+      "category": "Pictat papuci",
+      "price": "~39 lei",
+      "note": "Pentru markere.",
+      "art": "paint",
+      "link": "https://vopseapiele.ro/products/aditiv-vopsea-angelus-2-thin-pentru-aerografiere-29-5-ml"
+    },
+    {
+      "id": "cutiute",
+      "name": "Cutiuțe mici cu căpăcel",
+      "category": "Pictat papuci",
+      "price": "~7 lei / 6 bucăți",
+      "note": "Pentru vopsea, cu căpăcel. Multe și cât mai ieftine. Seturile ca în poză se găsesc online de la ~21 lei.",
+      "image": "images/cutiute.jpg",
+      "link": "https://www.profiart.ro/accesorii-pictura/set-6-recipiente-din-plastic-pentru-vopsea-13192"
+    },
+    {
+      "id": "paleta",
+      "name": "Paletă de pictat din lemn",
+      "category": "Pictat papuci",
+      "price": "18 - 34 lei",
+      "art": "palette",
+      "link": "https://www.magazinulartistilor.ro/paleta-lemn-ovala-pentru-mixat-culori-diferite-dimensiuni.html"
+    },
+    {
+      "id": "polygel",
+      "name": "Polygel alb, roz nud sau transparent",
+      "category": "Unghii",
+      "note": "Orice marcă. Polygel sau acrylgel, nu gel normal.",
+      "art": "tube",
+      "options": [
+        {
+          "name": "Alb lăptos, Gelaxyo N3 Milky",
+          "link": "https://www.gelaxyo.ro/gelaxyo-classic/10087-gelaxyo-acrylgel-n3-new-milky-15ml.html"
+        },
+        {
+          "name": "Roz nud, Gelaxyo PolyAcryl Nude Skin, 30 ml",
+          "price": "~74 lei",
+          "link": "https://irinacernei.ro/acrylgel-xoxo/1071-gelaxyo-polyacryl-gel-nude-skin.html"
+        },
+        {
+          "name": "Transparent, Gelaxyo Non-Sticky Clear, 15 ml",
+          "price": "~55 lei",
+          "link": "https://www.tienda.ro/gelaxyo-non-sticky/11767-gelaxyo-non-sticky-acrylgel-clear-flexible-15ml.html"
+        },
+        {
+          "name": "TP Nails Modeling Polygel, 60 g",
+          "price": "~149 lei",
+          "link": "https://tpnails.ro/polygel-clear/"
+        }
+      ]
+    },
+    {
+      "id": "pijamale",
+      "name": "Pijamale, orice model",
+      "category": "Haine",
+      "art": "pj",
+      "todo": "adaugă mărimea ta, altfel te vor întreba toți."
+    },
+    {
+      "id": "sala",
+      "name": "Haine de sală cute",
+      "category": "Haine",
+      "note": "Set sau salopetă mulată cu mânecă lungă, maro-vișiniu.",
+      "image": "images/sala.jpg",
+      "todo": "adaugă mărimea, și brandul dacă îl afli."
+    },
+    {
+      "id": "jelli",
+      "name": "jellí Liquid Shadow 3D chrome base",
+      "category": "Unghii",
+      "price": "60 lei",
+      "note": "Baza neagră pentru crom 3D, 5 g.",
+      "image": "images/jelli.jpg",
+      "link": "https://jelli.eu/en/products/jelli-liquid-shadow-3d-chrome-base-uv-led",
+      "todo": "pe site scrie că e doar pentru persoane cu acreditare și are info de precomandă, deci verifică dacă ajunge până la Crăciun."
+    },
+    {
+      "id": "gelaxyo",
+      "name": "Gelaxyo acrylgel Non-Sticky 01",
+      "category": "Unghii",
+      "price": "73,50 lei întreg, des la reducere",
+      "note": "15 ml, nuanța 01.",
+      "image": "images/gelaxyo.jpg",
+      "link": "https://www.gelaxyo.ro/gelaxyo-non-sticky/11437-gelaxyo-non-sticky-acrylgel-01-hema-free-15ml.html"
+    },
+    {
+      "id": "ulei",
+      "name": "Ulei de scalp cu rozmarin",
+      "category": "Beauty",
+      "price": "~12 €",
+      "note": "Ex. Mielle Rosemary Mint, sau orice altă marcă.",
+      "art": "oil",
+      "link": "https://eu.lookfantastic.com/p/mielle-organics-rosemary-mint-scalp-hair-strengthening-oil-59ml/12607418"
+    },
+    {
+      "id": "dreamcoat",
+      "name": "Color Wow Dream Coat Supernatural Spray",
+      "category": "Beauty",
+      "price": "de la ~70 lei (mini)",
+      "note": "Spray-ul anti-frizz. Varianta originală, nu Extra Strength sau cea pentru păr creț.",
+      "art": "oil",
+      "link": "https://www.sephora.ro/p/dream-coat-supernatural-spray---spray-anti-electrizare-pentru-stralucire-P10011106.html"
+    },
+    {
+      "id": "k18",
+      "name": "K18 Leave-in Molecular Repair Hair Mask",
+      "category": "Beauty",
+      "price": "~158 lei mini, 15 ml",
+      "note": "Nu e chiar necesară, dar sunt curioasă de ea. Pare cool :))",
+      "art": "oil",
+      "link": "https://www.sephora.ro/p/leave-in-molecular-repair-hair-mask---tratament----format-calatorie-P10052253.html"
+    },
+    {
+      "id": "carte",
+      "name": "Sunrise on the Reaping, Suzanne Collins",
+      "category": "Cărți și jocuri",
+      "note": "Cartea cu Haymitch. Neapărat în engleză și paperback.",
+      "art": "book",
+      "link": "https://carturesti.ro/carte/sunrise-on-the-reaping-5309499870"
+    },
+    {
+      "id": "forest",
+      "name": "Forest Shuffle",
+      "category": "Cărți și jocuri",
+      "note": "Jocul de bază.",
+      "art": "cards",
+      "link": "https://regatuljocurilor.ro/en/home/-forest-shuffle-english-edition"
+    },
+    {
+      "id": "forestext",
+      "name": "Extensie Forest Shuffle (opțional)",
+      "category": "Cărți și jocuri",
+      "note": "Oricare extensie, dar doar împreună cu jocul de bază.",
+      "art": "cards",
+      "options": [
+        {
+          "name": "Dartmoor",
+          "link": "https://carturesti.ro/boardgame/joc-de-societate-forest-shuffle-dartmoor-en-4819690336"
+        },
+        {
+          "name": "Orice altă extensie"
+        }
+      ]
+    },
+    {
+      "id": "cameo",
+      "name": "Silhouette Cameo 5 Alpha",
+      "category": "Un vis prea scump",
+      "price": "~1.500 lei",
+      "note": "Cutter pentru șabloane și stickere.",
+      "art": "cameo",
+      "link": "https://echipamentsublimare.ro/silhouette-cameo-5a-alb-silh-cameo-5a-wht-5t"
+    },
+    {
+      "id": "code",
+      "name": "The Nature of Code, Daniel Shiffman",
+      "category": "Cărți și jocuri",
+      "price": "~246 lei",
+      "note": "Sincer, e prea scumpă să merite, care sunt șansele să actually citesc eu o carte de coding?:)) Dar mi se pare cool.",
+      "image": "images/code.jpg",
+      "link": "https://www.libris.ro/carte-engleza/the-nature-of-code-daniel-shiffman/37021782",
+      "todo": "cea mai „tu” din toate reelurile. Aș pune-o pe listă. Reel: @thephdstudent."
+    },
+    {
+      "id": "bird",
+      "name": "Pasărea care îți dă scobitori",
+      "category": "Casă",
+      "note": "Apeși, se apleacă, îți aduce o scobitoare. Adorabilă, Mădălin ar zice ca umplu casa de chestii useless tho:))",
+      "image": "images/bird.jpg",
+      "todo": "ieftină și amuzantă, bună de cadou mic. Pe eMAG caută „dispenser scobitori design pasăre”. Reel: @oliviafinds_."
+    },
+    {
+      "id": "elf",
+      "name": "Little ELF, cutter de hârtie de cadou",
+      "category": "Casă",
+      "note": "M-am enervat ca am tăiat prost wrapping-urile pentru cadouri anul ăsta. Dar ar fi tot o chestie sezonala, probabil aș folosi-o o dată pe an și ar umple casa:)) nu știu cat de utilă ar fi dar era cool în reel.",
+      "image": "images/elf.jpg",
+      "todo": "folosești o lună pe an, iar anul ăsta ar ajunge după ce ai împachetat. Reel: @littleelfproducts."
+    },
+    {
+      "id": "dress",
+      "name": "Rochie olyv cu talie cinched",
+      "category": "Haine",
+      "note": "Doamne feri, am văzut pe reel și după am intrat pe site și e 1400 de lei. Și e și sold out. Cine dă 1400 de lei pe o rochie????? Mi se pare drăguță ideea ca se strânge în talie, mi-ar plăcea o rochiță care se strângă în talie, dar cred ca ar trebui sa probez oricum și clar nu la prețul ăsta:)))))",
+      "image": "images/dress.jpg",
+      "todo": "ca să o poată lua cineva, trebuie mărimea și modelul exact. Reel: @shopolyv."
+    },
+    {
+      "id": "brush",
+      "name": "Suport UV pentru periuță",
+      "category": "Casă",
+      "note": "Deci îmi doresc de așa mult timp o chestie de asta, cu loc de 2 periuțe, am căutat și pe temu, dar nu stiu, cred ca trebuie pusa pe perete și nu prea avem cum sa o punem in chirie I guess:( deci poate nu ar fi cel mai practic lucru, dar mi se pare cool.",
+      "image": "images/brush.jpg",
+      "todo": "arată bine pe perete, nu e esențial. Reel: @sagenferns."
+    }
+  ]
+}
