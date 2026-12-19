@@ -4,8 +4,7 @@ A static site with Iasmi's wishlists (Christmas, birthday, anytime). Iasmi does 
 files by hand: she asks Claude for a change, Claude edits the data, commits and pushes to
 `main`, and GitHub Actions publishes the site in about a minute.
 
-Site: https://wishlist.iasmi.ro (planned; until the domain is set up, the site is on the
-repo's GitHub Pages address).
+Site: https://iasminasilaschi.github.io/wishlist/
 
 ## Language
 
