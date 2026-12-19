@@ -266,6 +266,13 @@
       "link": "https://eu.lookfantastic.com/p/mielle-organics-rosemary-mint-scalp-hair-strengthening-oil-59ml/12607418"
     },
     {
+      "id": "aplicator-ulei",
+      "name": "Aplicator pentru uleiul de păr",
+      "category": "Beauty",
+      "note": "Dacă luați uleiul, ceva cu care să-l pun pe scalp: un pieptene în care torni uleiul, ca ăsta de pe Temu, sau ceva de masat. Am văzut random pe Temu, dar nu mă pricep.",
+      "image": "images/aplicator-ulei.jpg"
+    },
+    {
       "id": "dreamcoat",
       "name": "Color Wow Dream Coat Supernatural Spray",
       "category": "Beauty",
@@ -293,6 +300,15 @@
       "image": "images/geanta-machiaj.jpg",
       "link": "https://share.temu.com/VtB4LZKy8XB",
       "top": true
+    },
+    {
+      "id": "clame-catei",
+      "name": "Clame de păr cu teckel, pufoase",
+      "category": "Beauty",
+      "price": "12,91 lei, 2 bucăți",
+      "note": "Super random și adorabile, clar nu necesare, dar cute.",
+      "image": "images/clame-catei.jpg",
+      "link": "https://share.temu.com/HM0rvvMGvWB"
     },
     {
       "id": "carte",
@@ -376,6 +392,75 @@
       "note": "Deci îmi doresc de așa mult timp o chestie de asta, cu loc de 2 periuțe, am căutat și pe temu, dar nu stiu, cred ca trebuie pusa pe perete și nu prea avem cum sa o punem in chirie I guess:( deci poate nu ar fi cel mai practic lucru, dar mi se pare cool.",
       "image": "images/brush.jpg",
       "todo": "arată bine pe perete, nu e esențial. Reel: @sagenferns."
+    },
+    {
+      "id": "rocky",
+      "name": "Suport de ochelari Rocky",
+      "category": "Casă",
+      "price": "17,61 lei",
+      "note": "That's Rockyyyy! Doamne ce cute e. Probabil nu-l folosesc actually, că îmi arunc ochelarii random, dar ar fi momentul să am grijă de ei, I guess. Varianta pentru ochelari, nu cea pentru pixuri.",
+      "image": "images/rocky.jpg",
+      "link": "https://share.temu.com/HPygLojDxtB"
+    },
+    {
+      "id": "slapi-musafiri",
+      "name": "Șlapi cute pentru musafiri",
+      "category": "Casă",
+      "price": "~30-52 lei perechea",
+      "note": "Vreau să mai avem încă 2 perechi de șlapi în casă, mai ales pentru musafiri. Funny și adorabili, dar dintr-un material solid, să nu se strice sau să se scămoșeze și să arate nașpa. Câteva exemple random de pe Temu:",
+      "image": "images/slapi-musafiri.jpg",
+      "options": [
+        {
+          "name": "Pești clovn",
+          "price": "51,84 lei"
+        },
+        {
+          "name": "Verzi, cu ochi mari",
+          "price": "29,87 lei"
+        },
+        {
+          "name": "Iepurași",
+          "price": "41,90 lei"
+        },
+        {
+          "name": "Capibara",
+          "price": "35,83 lei"
+        }
+      ]
+    },
+    {
+      "id": "organizator-papuci",
+      "name": "Organizatoare de papuci",
+      "category": "Casă",
+      "price": "~57 lei setul de 12, pe Temu",
+      "note": "Ceva care să-mi țină papucii mai strânși, să nu mai ocupe așa mult spațiu în dulap și să-i pot depozita mai ok. Gen astea care pun o pereche peste alta.",
+      "image": "images/organizator-papuci.jpg"
+    },
+    {
+      "id": "sac-sticle",
+      "name": "Sac mare pentru sticle de reciclat",
+      "category": "Casă",
+      "price": "~27 lei, pe Temu",
+      "note": "La câte sticle strângem mereu, ar fi nice to have :)) L-am ține pe balcon, unde plouă și chestii, deci ar trebui să fie dintr-un material care rezistă la apă.",
+      "image": "images/sac-sticle.jpg"
+    },
+    {
+      "id": "masca-somn",
+      "name": "Mască de somn 3D",
+      "category": "Casă",
+      "price": "~16-20 lei, pe Temu",
+      "note": "Neapărat să nu stea flat pe ochi, mă stresează să-mi atingă orice genele. Să aibă pereți groși care o țin la distanță și găuri mai mărișoare pentru ochi, ca astea:",
+      "image": "images/masca-somn.jpg",
+      "options": [
+        {
+          "name": "Roz, cu găuri rotunde pentru ochi",
+          "price": "16,47 lei"
+        },
+        {
+          "name": "Neagră, „6D”",
+          "price": "20,21 lei"
+        }
+      ]
     }
   ]
 }
