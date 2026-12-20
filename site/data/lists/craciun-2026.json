@@ -365,23 +365,31 @@
       "id": "forest",
       "name": "Forest Shuffle",
       "category": "Cărți și jocuri",
-      "note": "Jocul de bază, dacă nu găsiți Smoky Mountains.",
+      "note": "Jocul de bază, dacă nu găsiți Smoky Mountains. Sau Dartmoor, care e tot stand-alone, nu extensie.",
       "image": "images/forest.jpg",
-      "link": "https://regatuljocurilor.ro/en/home/-forest-shuffle-english-edition"
+      "link": "https://regatuljocurilor.ro/en/home/-forest-shuffle-english-edition",
+      "options": [
+        {
+          "name": "Forest Shuffle: Dartmoor, stand-alone",
+          "link": "https://carturesti.ro/boardgame/joc-de-societate-forest-shuffle-dartmoor-en-4819690336"
+        }
+      ]
     },
     {
       "id": "forestext",
-      "name": "Extensie Forest Shuffle (opțional)",
+      "name": "Extensie pentru Forest Shuffle de bază (opțional)",
       "category": "Cărți și jocuri",
       "note": "Oricare extensie, dar doar împreună cu jocul de bază.",
       "art": "cards",
       "options": [
         {
-          "name": "Dartmoor",
-          "link": "https://carturesti.ro/boardgame/joc-de-societate-forest-shuffle-dartmoor-en-4819690336"
+          "name": "Alpine"
         },
         {
-          "name": "Orice altă extensie"
+          "name": "Woodland Edge"
+        },
+        {
+          "name": "Exploration"
         }
       ]
     },
