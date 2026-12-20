@@ -126,6 +126,9 @@ When she has received something: delete the item (and its photo in `site/images/
   If Pillow is missing: `pip install pillow`.
 - If she only sends a shop link, try to get the product photo from the page. If that fails,
   use an `art` illustration and tell her she can send a screenshot.
+- When you replace an existing photo, save it under a new file name (e.g. `sala-2.jpg`) and
+  delete the old one. Browsers and GitHub Pages cache images, so a new photo under the same
+  name can keep showing the old one for a while.
 - Don't commit large original photos, and ask before adding photos of other people.
 
 ## Privacy
