@@ -268,10 +268,20 @@
     },
     {
       "id": "pijamale",
-      "name": "Pijamale, orice model",
+      "name": "Pijamale pufoase și subțiri",
       "category": "Haine",
-      "art": "pj",
+      "price": "~70 - 120 lei, gen Temu",
+      "note": "De ambele aș avea nevoie, și pufoase, și subțiri. Pot fi și funny, dar să nu fie bluza prea scurtă, că-s babă și mi-e frig la șale noaptea :)) Pozele sunt doar inspo.",
+      "image": "images/pijamale.jpg",
       "todo": "adaugă mărimea ta, altfel te vor întreba toți."
+    },
+    {
+      "id": "tricouri-casa",
+      "name": "Tricouri oversized de dormit / de casă",
+      "category": "Haine",
+      "price": "~45 - 80 lei, gen Temu",
+      "note": "Niciodată nu am tricouri de dormit sau de casă. Să fie oversized și funny, cu modele faine, amuzante sau cute, nu boring, că oricum le port doar în casă și vreau să-mi aducă niște fericire :)) Pozele sunt doar inspo.",
+      "image": "images/tricouri-casa.jpg"
     },
     {
       "id": "sala",
