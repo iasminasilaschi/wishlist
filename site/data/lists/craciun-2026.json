@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "items": [
     {
       "id": "miere",
@@ -461,6 +461,15 @@
           "price": "20,21 lei"
         }
       ]
+    },
+    {
+      "id": "set-compresie",
+      "name": "Set de organizatoare cu compresie pentru bagaj",
+      "category": "Travel",
+      "price": "44,42 lei, set de 6",
+      "note": "Set de organizat și de compresie, de alea cu fermoar dublu, să facă hainele mai mici pentru travel. Preferabil roz pudrat.",
+      "image": "images/set-compresie.jpg",
+      "link": "https://share.temu.com/0eqFzuOsMZB"
     }
   ]
 }
