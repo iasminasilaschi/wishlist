@@ -365,22 +365,16 @@
       "id": "forest",
       "name": "Forest Shuffle",
       "category": "Cărți și jocuri",
-      "note": "Jocul de bază, dacă nu găsiți Smoky Mountains. Sau Dartmoor, care e tot stand-alone, nu extensie.",
+      "note": "Jocul de bază, dacă nu găsiți Smoky Mountains.",
       "image": "images/forest.jpg",
-      "link": "https://regatuljocurilor.ro/en/home/-forest-shuffle-english-edition",
-      "options": [
-        {
-          "name": "Forest Shuffle: Dartmoor, stand-alone",
-          "link": "https://carturesti.ro/boardgame/joc-de-societate-forest-shuffle-dartmoor-en-4819690336"
-        }
-      ]
+      "link": "https://regatuljocurilor.ro/en/home/-forest-shuffle-english-edition"
     },
     {
       "id": "forestext",
       "name": "Extensie pentru Forest Shuffle de bază (opțional)",
       "category": "Cărți și jocuri",
-      "note": "Oricare extensie, dar doar împreună cu jocul de bază.",
-      "art": "cards",
+      "note": "Oricare extensie, dar doar împreună cu jocul de bază. Prefer una din primele două, Alpine sau Woodland Edge. Exploration o au deja prietenii mei și am încercat-o.",
+      "image": "images/forestext.jpg",
       "options": [
         {
           "name": "Alpine"
@@ -389,7 +383,7 @@
           "name": "Woodland Edge"
         },
         {
-          "name": "Exploration"
+          "name": "Exploration, doar dacă nu găsiți altă extensie"
         }
       ]
     },
@@ -402,6 +396,23 @@
       "image": "images/code.jpg",
       "link": "https://www.libris.ro/carte-engleza/the-nature-of-code-daniel-shiffman/37021782",
       "todo": "cea mai „tu” din toate reelurile. Aș pune-o pe listă. Reel: @thephdstudent."
+    },
+    {
+      "id": "forest-dartmoor",
+      "name": "Forest Shuffle: Dartmoor + extensia Exmoor",
+      "category": "Cărți și jocuri",
+      "note": "Dartmoor e tot stand-alone, iar Exmoor e extensia lui. Cândva aș vrea să le am pe toate, dar nu neapărat încă :))",
+      "image": "images/forest-dartmoor.jpg",
+      "options": [
+        {
+          "name": "Forest Shuffle: Dartmoor",
+          "link": "https://carturesti.ro/boardgame/joc-de-societate-forest-shuffle-dartmoor-en-4819690336"
+        },
+        {
+          "name": "Extensia Exmoor, doar cu Dartmoor",
+          "link": "https://www.lookout-spiele.de/en/games/exmoor.html"
+        }
+      ]
     },
     {
       "id": "bird",
