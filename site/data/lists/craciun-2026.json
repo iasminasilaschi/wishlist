@@ -2,16 +2,6 @@
   "updated": "2026-12-20",
   "items": [
     {
-      "id": "forest-smoky",
-      "name": "Forest Shuffle: Smoky Mountains",
-      "category": "Cărți și jocuri",
-      "price": "~30 €",
-      "note": "OMG, aparent a apărut și o a treia ediție, Smoky Mountains, și pare foarte cool. De fapt pe asta o vreau mai mult decât jocul de bază, pentru că e stand-alone, nu extensie. Asta o doresc!",
-      "image": "images/forest-smoky.jpg",
-      "link": "https://www.lookout-spiele.de/en/games/smoky.html",
-      "top": true
-    },
-    {
       "id": "miere",
       "name": "Borcan de miere cu bețișor",
       "category": "Pentru ceai",
@@ -360,6 +350,16 @@
       "note": "Cartea cu Haymitch. Neapărat în engleză și paperback.",
       "image": "images/carte.jpg",
       "link": "https://carturesti.ro/carte/sunrise-on-the-reaping-5309499870"
+    },
+    {
+      "id": "forest-smoky",
+      "name": "Forest Shuffle: Smoky Mountains",
+      "category": "Cărți și jocuri",
+      "price": "~30 €",
+      "note": "OMG, aparent a apărut și o a treia ediție, Smoky Mountains, și pare foarte cool. De fapt pe asta o vreau mai mult decât jocul de bază, pentru că e stand-alone, nu extensie. Asta o doresc!",
+      "image": "images/forest-smoky.jpg",
+      "link": "https://www.lookout-spiele.de/en/games/smoky.html",
+      "top": true
     },
     {
       "id": "forest",
