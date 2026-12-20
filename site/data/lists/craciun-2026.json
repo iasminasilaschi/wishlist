@@ -306,7 +306,7 @@
       "category": "Beauty",
       "price": "~12 €",
       "note": "Ex. Mielle Rosemary Mint, sau orice altă marcă.",
-      "art": "oil",
+      "image": "images/ulei.jpg",
       "link": "https://eu.lookfantastic.com/p/mielle-organics-rosemary-mint-scalp-hair-strengthening-oil-59ml/12607418"
     },
     {
@@ -322,7 +322,7 @@
       "category": "Beauty",
       "price": "de la ~70 lei (mini)",
       "note": "Spray-ul anti-frizz. Varianta originală, nu Extra Strength sau cea pentru păr creț.",
-      "art": "oil",
+      "image": "images/dreamcoat.jpg",
       "link": "https://www.sephora.ro/p/dream-coat-supernatural-spray---spray-anti-electrizare-pentru-stralucire-P10011106.html"
     },
     {
@@ -331,7 +331,7 @@
       "category": "Beauty",
       "price": "~158 lei mini, 15 ml",
       "note": "Nu e chiar necesară, dar sunt curioasă de ea. Pare cool :))",
-      "art": "oil",
+      "image": "images/k18.jpg",
       "link": "https://www.sephora.ro/p/leave-in-molecular-repair-hair-mask---tratament----format-calatorie-P10052253.html"
     },
     {
@@ -348,15 +348,24 @@
       "name": "Sunrise on the Reaping, Suzanne Collins",
       "category": "Cărți și jocuri",
       "note": "Cartea cu Haymitch. Neapărat în engleză și paperback.",
-      "art": "book",
+      "image": "images/carte.jpg",
       "link": "https://carturesti.ro/carte/sunrise-on-the-reaping-5309499870"
+    },
+    {
+      "id": "forest-smoky",
+      "name": "Forest Shuffle: Smoky Mountains",
+      "category": "Cărți și jocuri",
+      "price": "~30 €",
+      "note": "OMG, aparent a apărut și o a treia ediție, Smoky Mountains, și pare foarte cool. De fapt pe asta o vreau mai mult decât jocul de bază, pentru că e stand-alone, nu extensie. Asta o doresc!",
+      "image": "images/forest-smoky.jpg",
+      "link": "https://www.lookout-spiele.de/en/games/smoky.html"
     },
     {
       "id": "forest",
       "name": "Forest Shuffle",
       "category": "Cărți și jocuri",
-      "note": "Jocul de bază.",
-      "art": "cards",
+      "note": "Jocul de bază, dacă nu găsiți Smoky Mountains.",
+      "image": "images/forest.jpg",
       "link": "https://regatuljocurilor.ro/en/home/-forest-shuffle-english-edition"
     },
     {
