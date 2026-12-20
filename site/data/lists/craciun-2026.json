@@ -26,8 +26,8 @@
       "name": "Vopsele Angelus, 29,5 ml",
       "category": "Pictat papuci",
       "price": "~29 lei bucata",
-      "note": "Sau neon, sidefat, glitter.",
-      "art": "paint",
+      "note": "Sau neon, sidefat, glitter. În poză sunt cele pe care le am deja.",
+      "image": "images/vopsele.jpg",
       "link": "https://paintup.ro",
       "colors": [
         {
@@ -139,21 +139,65 @@
       ]
     },
     {
+      "id": "vopsele-fun",
+      "name": "Vopsele fun de la SneakArts",
+      "category": "Pictat papuci",
+      "note": "Orice vopsea interesantă: glow in the dark, cameleon, care își schimbă culoarea. Până acum am luat de la ei UV Noir, care ar trebui să se facă neagră la lumină și în rest să fie albă. Nu am încercat-o încă, dar mi se pare fun. Paintup a început să distribuie și SneakArts.",
+      "art": "paint",
+      "link": "https://sneakarts.com/en/paint/",
+      "options": [
+        {
+          "name": "Glow in the dark",
+          "link": "https://sneakarts.com/en/luminous-paint/glow-in-the-dark.html"
+        },
+        {
+          "name": "Cameleon",
+          "link": "https://sneakarts.com/en/cameleon/chameleon-paint-blue-green.html"
+        },
+        {
+          "name": "UV, reactivă la soare",
+          "link": "https://sneakarts.com/en/uv/sneakers-paint-uv-sun.html"
+        }
+      ]
+    },
+    {
+      "id": "kixkote",
+      "name": "Ceva de la KixKote",
+      "category": "Pictat papuci",
+      "note": "Un brand foarte fun pe care mi-ar plăcea să-l încerc. Au un sistem șmecher pentru vopsit tălpile, pe cauciuc, și mi s-ar părea fain dacă ar ține vopseaua și acolo. Nu știu dacă livrează în România.",
+      "art": "paint",
+      "link": "https://kixkote.com"
+    },
+    {
       "id": "pensule",
       "name": "Pensule de detalii, cât mai minuscule",
       "category": "Pictat papuci",
       "note": "Angelus sau de nail art.",
-      "art": "brushes",
+      "image": "images/pensule.jpg",
       "link": "https://paintup.ro/product/pensule-angelus-pentru-detalii/"
     },
     {
       "id": "markere",
       "name": "Markere goale pentru vopsea",
       "category": "Pictat papuci",
-      "price": "de la ~30 lei",
-      "note": "Cele mai subțiri pe care le găsești.",
-      "art": "marker",
+      "price": "de la ~3 €",
+      "note": "Cât mai subțiri, ideal 2: unul pentru alb și unul pentru negru. Vopsea am, îmi mai trebuie doar 2-Thin ca să le umplu. Cele de la SneakArts sunt mult mai subțiri decât cel mai mic Angelus (3 mm) și le-aș prefera, dar nu știu dacă livrează în România.",
+      "image": "images/markere.jpg",
       "options": [
+        {
+          "name": "SneakArts Empty Marker 0,7 mm",
+          "price": "~3 €",
+          "link": "https://sneakarts.com/en/markers/empty-marker.html"
+        },
+        {
+          "name": "SneakArts Precision, ar fi perf",
+          "link": "https://sneakarts.com/en/markers/"
+        },
+        {
+          "name": "SneakArts Watercolor Brush Pen, cu vârf de pensulă",
+          "price": "2,50 €",
+          "link": "https://sneakarts.com/en/markers/"
+        },
         {
           "name": "Marker gol Angelus, vârf de 3 mm",
           "price": "~30 lei",
@@ -338,6 +382,22 @@
       "note": "Cutter pentru șabloane și stickere.",
       "art": "cameo",
       "link": "https://echipamentsublimare.ro/silhouette-cameo-5a-alb-silh-cameo-5a-wht-5t"
+    },
+    {
+      "id": "airbrush",
+      "name": "Aerograf (airbrush) cu compresor",
+      "category": "Un vis prea scump",
+      "note": "Încă n-am făcut research, dar unul super bun, pe care îl recomandă oamenii din comunitatea de sneaker painting, ar fi cool. Am căutat random și am dat de astea două:",
+      "art": "airbrush",
+      "options": [
+        {
+          "name": "Harder & Steenbeck Evolution 2in1",
+          "price": "~1.395 lei"
+        },
+        {
+          "name": "Badger Patriot 105, de pe super-hobby.ro"
+        }
+      ]
     },
     {
       "id": "code",
