@@ -290,16 +290,6 @@
       "link": "https://www.sephora.ro/p/leave-in-molecular-repair-hair-mask---tratament----format-calatorie-P10052253.html"
     },
     {
-      "id": "geanta-machiaj",
-      "name": "Borsetă mare de machiaj, roz",
-      "category": "Beauty",
-      "price": "34,92 lei",
-      "note": "Asta o vreau! Varianta roz. Pe Temu e în depozit local, deci ajunge în 3 zile. Dacă luați alta, vreau neapărat să fie mare: să am loc de cremele mele de skincare, un loc fain în care soluția preparată să stea în picioare, ca la asta, și loc pentru chestiile mici pe care de obicei le pierd.",
-      "image": "images/geanta-machiaj.jpg",
-      "link": "https://share.temu.com/VtB4LZKy8XB",
-      "top": true
-    },
-    {
       "id": "clame-catei",
       "name": "Clame de păr cu teckel, pufoase",
       "category": "Beauty",
@@ -459,6 +449,16 @@
           "price": "20,21 lei"
         }
       ]
+    },
+    {
+      "id": "geanta-machiaj",
+      "name": "Borsetă mare de machiaj, roz",
+      "category": "Travel",
+      "price": "34,92 lei",
+      "note": "Asta o vreau! Varianta roz. Pe Temu e în depozit local, deci ajunge în 3 zile. Dacă luați alta, vreau neapărat să fie mare: să am loc de cremele mele de skincare, un loc fain în care soluția preparată să stea în picioare, ca la asta, și loc pentru chestiile mici pe care de obicei le pierd.",
+      "image": "images/geanta-machiaj.jpg",
+      "link": "https://share.temu.com/VtB4LZKy8XB",
+      "top": true
     },
     {
       "id": "set-compresie",
