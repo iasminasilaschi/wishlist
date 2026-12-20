@@ -394,31 +394,6 @@
       ]
     },
     {
-      "id": "cameo",
-      "name": "Silhouette Cameo 5 Alpha",
-      "category": "Un vis prea scump",
-      "price": "~1.500 lei",
-      "note": "Cutter pentru șabloane și stickere.",
-      "art": "cameo",
-      "link": "https://echipamentsublimare.ro/silhouette-cameo-5a-alb-silh-cameo-5a-wht-5t"
-    },
-    {
-      "id": "airbrush",
-      "name": "Aerograf (airbrush) cu compresor",
-      "category": "Un vis prea scump",
-      "note": "Încă n-am făcut research, dar unul super bun, pe care îl recomandă oamenii din comunitatea de sneaker painting, ar fi cool. Am căutat random și am dat de astea două:",
-      "art": "airbrush",
-      "options": [
-        {
-          "name": "Harder & Steenbeck Evolution 2in1",
-          "price": "~1.395 lei"
-        },
-        {
-          "name": "Badger Patriot 105, de pe super-hobby.ro"
-        }
-      ]
-    },
-    {
       "id": "code",
       "name": "The Nature of Code, Daniel Shiffman",
       "category": "Cărți și jocuri",
@@ -553,6 +528,61 @@
       "note": "Set de organizat și de compresie, de alea cu fermoar dublu, să facă hainele mai mici pentru travel. Preferabil roz pudrat.",
       "image": "images/set-compresie.jpg",
       "link": "https://share.temu.com/0eqFzuOsMZB"
+    },
+    {
+      "id": "cameo",
+      "name": "Silhouette Cameo 5 Alpha",
+      "category": "Un vis prea scump",
+      "price": "~1.500 lei",
+      "note": "Cutter pentru șabloane și stickere.",
+      "art": "cameo",
+      "link": "https://echipamentsublimare.ro/silhouette-cameo-5a-alb-silh-cameo-5a-wht-5t"
+    },
+    {
+      "id": "airbrush",
+      "name": "Aerograf (airbrush) cu compresor",
+      "category": "Un vis prea scump",
+      "note": "Încă n-am făcut research, dar unul super bun, pe care îl recomandă oamenii din comunitatea de sneaker painting, ar fi cool. Am căutat random și am dat de astea două:",
+      "art": "airbrush",
+      "options": [
+        {
+          "name": "Harder & Steenbeck Evolution 2in1",
+          "price": "~1.395 lei"
+        },
+        {
+          "name": "Badger Patriot 105, de pe super-hobby.ro"
+        }
+      ]
+    },
+    {
+      "id": "pashion",
+      "name": "Pashions :))",
+      "category": "Un vis prea scump",
+      "price": "de la ~1.400 lei",
+      "note": "Pantofii Pashion, cu toc care se poate scoate, ca să devină flats. Oricare dintre ăștia:",
+      "image": "images/pashion.jpg",
+      "link": "https://pashionfootwear.com",
+      "options": [
+        {
+          "name": "D'Orsay",
+          "link": "https://pashionfootwear.com/products/the-dorsay-pointe-coal-leather"
+        },
+        {
+          "name": "Amy Boot",
+          "price": "~265 $",
+          "link": "https://pashionfootwear.com/products/the-amy-bootie-walnut-suede-3-stiletto"
+        },
+        {
+          "name": "Audrey Buckle Slingback, Ivory Leather, toc de 4\"",
+          "price": "1.443 lei",
+          "link": "https://pashionfootwear.com/products/the-slingback-buckle-coal-leather-flat"
+        },
+        {
+          "name": "Blake Boot, Cherry Mocha Leather, toc de 3\"",
+          "price": "2.165 lei",
+          "link": "https://pashionfootwear.com"
+        }
+      ]
     }
   ]
 }
