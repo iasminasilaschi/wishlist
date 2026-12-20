@@ -88,14 +88,24 @@ function renderItems(items) {
     $('categories').innerHTML = (categories.length > 1 ? ['Toate', ...categories] : []).map((c) =>
       `<button class="chip" type="button" aria-pressed="${c === active}" data-category="${esc(c)}">${esc(c)}</button>`).join('');
 
-    const shown = categories.filter((c) => active === 'Toate' || c === active);
-    $('list').innerHTML = shown.map((c) => {
-      const inCategory = visible.filter((i) => i.category === c);
-      return `<section style="--n:${Math.min(4, inCategory.length)}">
-        <h2>${esc(c)}</h2>
-        <div class="grid">${inCategory.map(card).join('')}</div>
-      </section>`;
-    }).join('') || '<p class="status">Lista e goală deocamdată.</p>';
+    // "Toate" opens with a "Top" section holding every top item; those items are then
+    // left out of their categories so nothing shows twice. A single category tab lists
+    // all of its items, top ones first.
+    const all = active === 'Toate';
+    const tops = visible.filter((i) => i.top);
+    const topSection = all && tops.length && categories.length > 1;
+    const sections = [];
+    if (topSection) sections.push(['Top', tops]);
+    for (const c of categories) {
+      if (!all && c !== active) continue;
+      const inCategory = visible.filter((i) => i.category === c && !(topSection && i.top));
+      if (inCategory.length) sections.push([c, [...inCategory.filter((i) => i.top), ...inCategory.filter((i) => !i.top)]]);
+    }
+
+    $('list').innerHTML = sections.map(([title, list]) => `<section style="--n:${Math.min(4, list.length)}">
+        <h2>${esc(title)}</h2>
+        <div class="grid">${list.map(card).join('')}</div>
+      </section>`).join('') || '<p class="status">Lista e goală deocamdată.</p>';
   };
 
   $('categories').addEventListener('click', (e) => {

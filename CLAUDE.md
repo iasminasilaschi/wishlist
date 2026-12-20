@@ -103,12 +103,14 @@ Everything else is optional.
 
 - `category`: items are grouped by it, in order of first appearance. Reuse existing
   categories with the exact same spelling; add a new one only when none fits.
-- The order of `items` is the order on the site. "Move it up" means move it in the file.
+- The order of `items` is the order on the site, with one exception: in the "Toate" view, every
+  `top` item is shown first, in its own "Top" section, and left out of its category; in a single
+  category tab, `top` items come first. "Move it up" means move it in the file.
 - `note`: the text for friends. Keep Iasmi's voice; don't rewrite her notes unless asked.
 - `image` or `art`: a real photo, or an illustration from `art.js` (`paint`, `brushes`, `bee`,
   `cameo`, `marker`, `pots`, `palette`, `tube`, `pj`, `gym`, `oil`, `book`, `cards`, `gift`).
   With neither, `gift` is used. New illustrations can go in `art.js` (400×300 SVG, same style).
-- `top: true`: the "top" badge, for what she wants most.
+- `top: true`: the "top" badge, for what she wants most; also puts the item in the "Top" section.
 - `options`: variants to choose from (models, shops).
 - `colors`: shades. `have: true` = she already has it; listed under "Am deja, deci nu astea".
 - `hidden: true`: not shown on the site, kept in the file (ideas she's unsure about).
